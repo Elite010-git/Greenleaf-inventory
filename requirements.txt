@@ -1,0 +1,11 @@
+Flask>=3.0
+Werkzeug>=3.0
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+reportlab>=4.0
+pytest>=8.0
+# optional: richer fake supplier details in seed_data.py
+faker>=24.0
+# optional: production server (used by the Dockerfile)
+gunicorn>=22.0
